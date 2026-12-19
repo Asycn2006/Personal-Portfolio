@@ -72,7 +72,7 @@
               <router-link class="btn btn-primary-glow width-200 rounded-pill text-decoration-none" :to="{ path: '/', hash: '#contact' }">
                 Contact Me &nbsp;<i class="bi bi-arrow-right-circle-fill"></i>
               </router-link>
-              <a :href="cvPdf" download="Vong-Vathana_CV_Backend-Developer.pdf" class="btn btn-outline-glow width-200 rounded-pill text-decoration-none d-inline-flex align-items-center justify-content-center">
+              <a :href="cvPdf" download="Vong Vathana-CV.pdf" class="btn btn-outline-glow width-200 rounded-pill text-decoration-none d-inline-flex align-items-center justify-content-center">
                 <i class="bi bi-arrow-down-circle-fill me-2"></i> Download CV
               </a>
             </div>
@@ -226,7 +226,7 @@
                   <p class="text-cyan fw-semibold mb-0">Role: UX-UI, Frontend &amp; Hosting Server</p>
                   <p class="text-gray-400 extra-small">Academic Project Developer</p>
                 </div>
-                <a href="https://frontend-ant-forum.vtn.work.gd/" target="_blank" class="btn btn-outline-glow btn-sm rounded-pill px-3 py-1">
+                <a href="https://front-end-ant-forum.vercel.app/" target="_blank" class="btn btn-outline-glow btn-sm rounded-pill px-3 py-1">
                   <i class="bi bi-box-arrow-up-right me-1"></i> Live Site
                 </a>
               </div>
@@ -347,8 +347,7 @@
             <div class="d-flex flex-wrap gap-2 justify-content-lg-start justify-content-center">
               <span class="interest-tag"><i class="bi bi-laptop"></i> Web Applications</span>
               <span class="interest-tag"><i class="bi bi-hdd-network"></i> RESTful APIs</span>
-              <span class="interest-tag"><i class="bi bi-shield-lock-fill"></i> Secure Auth</span>
-              <span class="interest-tag"><i class="bi bi-server"></i> Cloud &amp; VPS Hosting</span>
+              <span class="interest-tag"><i class="bi bi-camera-video-fill"></i> Video Editor</span>
             </div>
           </div>
           <div class="col-lg-8">
@@ -452,7 +451,7 @@
               <!-- Certificate Picture Preview Thumbnail -->
               <div class="col-md-5">
                 <div class="cert-preview-wrapper" @click="openCertModal" title="Click to view full certificate">
-                  <img src="../assets/img/certificate.png" alt="ANT Certificate - Vong Vathana" class="cert-preview-img" />
+                  <img src="../assets/img/certificate.jpg" alt="ANT Certificate - Vong Vathana" class="cert-preview-img" />
                   <div class="cert-preview-overlay">
                     <i class="bi bi-zoom-in text-white fs-3 mb-1"></i>
                     <span class="text-white small fw-bold">Click to Expand</span>
@@ -465,8 +464,8 @@
               <button class="btn btn-primary-glow rounded-pill px-4" @click="openCertModal">
                 <i class="bi bi-eye-fill me-2"></i> View Full Certificate
               </button>
-              <a :href="cvPdf" download="Vong-Vathana_CV_Backend-Developer.pdf" class="btn btn-outline-glow rounded-pill px-4">
-                <i class="bi bi-file-earmark-pdf-fill me-2"></i> Download CV PDF
+              <a :href="certificatePdf" download="Certificate.pdf" class="btn btn-outline-glow rounded-pill px-4">
+                <i class="bi bi-file-earmark-pdf-fill me-2"></i> Download Certificate
               </a>
             </div>
           </div>
@@ -549,13 +548,13 @@
       <div class="row g-4 justify-content-center">
         <!-- Email -->
         <div class="col-md-6 col-lg-3">
-          <a href="mailto:vong.vathana.2006@gmail.com" class="text-decoration-none">
+          <a href="mailto:im.vongvathana@gmail.com" class="text-decoration-none">
             <div class="contact-info-card glass-card p-4 rounded-4 text-center h-100 flex-column align-items-center mb-0">
               <div class="contact-icon-box mb-3">
                 <i class="bi bi-envelope-at-fill"></i>
               </div>
               <h4 class="fs-6 mb-1 text-white fw-bold">Email Address</h4>
-              <p class="text-cyan small mb-0 text-break">vong.vathana.2006@gmail.com</p>
+              <p class="text-cyan small mb-0 text-break">im.vongvathana@gmail.com</p>
             </div>
           </a>
         </div>
@@ -608,7 +607,7 @@
           <a href="https://t.me/Vong_Vathana" target="_blank" class="social-circle-btn" aria-label="Telegram">
             <i class="bi bi-telegram"></i>
           </a>
-          <a href="mailto:vong.vathana.2006@gmail.com" class="social-circle-btn" aria-label="Email">
+          <a href="mailto:im.vongvathana@gmail.com" class="social-circle-btn" aria-label="Email">
             <i class="bi bi-envelope-fill"></i>
           </a>
         </div>
@@ -627,7 +626,7 @@
       </div>
 
       <div class="mb-3 rounded-3 overflow-hidden border border-warning border-opacity-25 shadow-lg bg-black text-center">
-        <img src="../assets/img/certificate.png" alt="ANT Certificate of Completion - Vong Vathana" class="img-fluid w-100" />
+        <img src="../assets/img/Certificate.jpg" alt="ANT Certificate of Completion - Vong Vathana" class="img-fluid w-100" />
       </div>
 
       <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 text-start p-3 rounded-3 mb-3" style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08);">
@@ -641,8 +640,8 @@
       </div>
 
       <div class="d-flex justify-content-center gap-3">
-        <a :href="cvPdf" download="Vong-Vathana_CV_Backend-Developer.pdf" class="btn btn-primary-glow rounded-pill px-4">
-          <i class="bi bi-file-earmark-pdf-fill me-2"></i> Download CV PDF
+        <a :href="certificatePdf" download="Certificate.pdf" class="btn btn-primary-glow rounded-pill px-4">
+          <i class="bi bi-file-earmark-pdf-fill me-2"></i> Download Certificate
         </a>
         <button type="button" class="btn btn-outline-glow rounded-pill px-4" @click="closeCertModal">
           Close
@@ -685,7 +684,8 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue';
 import Header from "../Layouts/header.vue";
-import cvPdf from "../assets/cv/Vong-Vathana_CV_Backend-Developer.pdf";
+const cvPdf = "/Vong Vathana-CV.pdf";
+const certificatePdf = "/Certificate.pdf";
 
 // Modal state
 const isCertModalOpen = ref(false);
@@ -724,7 +724,7 @@ const defaultProjects = [
     project_type: 'UX-UI, Frontend and Hosting Server',
     description: 'Designed UI/UX component architecture, integrated RESTful APIs, global state with Pinia, and deployed on Contabo VPS via aaPanel and PM2.',
     technologies: 'Vue.js, Pinia, Node.js, Express, Contabo VPS, aaPanel, PM2, Figma',
-    live_demo_url: 'https://frontend-ant-forum.vtn.work.gd/',
+    live_demo_url: 'https://front-end-ant-forum.vercel.app/',
     github_url: 'https://github.com/Asycn2006'
   }
 ];
@@ -772,14 +772,16 @@ const skills = [
     ]
   },
   {
-    category: 'DevOps, Tools & UX/UI',
+    category: 'DevOps, Tools & UX/UI & Design',
     description: 'Deployment, version control, and design tools.',
     level: 'Proficient',
     items: [
       { name: 'Git & GitHub', level: '92%' },
       { name: 'Contabo VPS & aaPanel / PM2', level: '85%' },
       { name: 'Postman (API Testing)', level: '88%' },
-      { name: 'Figma (UI/UX Design)', level: '84%' }
+      { name: 'Figma (UI/UX Design)', level: '84%' },
+      { name: 'CapCut', level: '82%' },
+      { name: 'Photoshop', level: '80%' }
     ]
   }
 ];
