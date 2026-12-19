@@ -451,7 +451,7 @@
               <!-- Certificate Picture Preview Thumbnail -->
               <div class="col-md-5">
                 <div class="cert-preview-wrapper" @click="openCertModal" title="Click to view full certificate">
-                  <img src="../assets/img/certificate.jpg" alt="ANT Certificate - Vong Vathana" class="cert-preview-img" />
+                  <img src="../assets/img/Certificate.jpg" alt="ANT Certificate - Vong Vathana" class="cert-preview-img" />
                   <div class="cert-preview-overlay">
                     <i class="bi bi-zoom-in text-white fs-3 mb-1"></i>
                     <span class="text-white small fw-bold">Click to Expand</span>
